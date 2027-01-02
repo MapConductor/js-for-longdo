@@ -1,6 +1,6 @@
 {
   "name": "@mapconductor/js-for-longdo",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Framework-independent longdo provider core for MapConductor (shared by react-for-longdo and vue-for-longdo)",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
@@ -37,7 +37,7 @@
     "@mapconductor/js-sdk-core": "^0.5.0"
   },
   "dependencies": {
-    "@mapconductor/js-sdk-core": "^0.5.0"
+    "@mapconductor/js-sdk-core": "^0.5.2"
   },
   "devDependencies": {
     "maplibre-gl": "^6.23.1",
